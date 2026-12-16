@@ -1,0 +1,40 @@
+# Local spec (never push to GitHub)
+PROJECT_SPEC.md
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw / intermediate datasets & local artifacts
+data/
+*.parquet
+*.jsonl
+*.sqlite
+*.db
+*.duckdb
+mlruns/
+.dlt/*.toml
+!.dlt/config.toml
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
